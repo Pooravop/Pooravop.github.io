@@ -1,0 +1,34 @@
+{
+  "repos": {
+    "StingraySoftware/stingray": { "name": "Stingray", "about": "X-ray astronomy in Python", "icon": "pulse" },
+    "stdlib-js/stdlib": { "name": "stdlib", "about": "Numerical library for JavaScript and C", "icon": "curve" },
+    "radis/radis": { "name": "RADIS", "about": "Infrared spectra of molecules", "icon": "spectrum" },
+    "aeon-toolkit/aeon": { "name": "aeon", "about": "Machine learning on time series", "icon": "series" },
+    "fortran-lang/fpm": { "name": "fpm", "about": "Fortran's package manager", "icon": "card" },
+    "fortran-lang/stdlib": { "name": "Fortran stdlib", "about": "Fortran's standard library", "icon": "card" },
+    "pybamm-team/PyBaMM": { "name": "PyBaMM", "about": "Battery simulation in Python", "icon": "battery" },
+    "qutip/qutip": { "name": "QuTiP", "about": "Quantum physics in Python", "icon": "atom" },
+    "pvlib/pvlib-python": { "name": "pvlib", "about": "Solar power modelling", "icon": "sun" },
+    "MDAnalysis/mdanalysis": { "name": "MDAnalysis", "about": "Molecular dynamics in Python", "icon": "molecule" },
+    "pwndbg/pwndbg": { "name": "pwndbg", "about": "Debugger tools for security work", "icon": "bug" },
+    "cytoscape/cytoscape.js": { "name": "Cytoscape.js", "about": "Graph drawing in JavaScript", "icon": "molecule" }
+  },
+  "rules": [
+    { "repo": "stdlib-js/stdlib", "title": "refactor: use `constants/float64/nan`", "group": "stdlib-nan", "note": "The C code for these distributions made its own NaN by dividing zero by zero. Swapping that for the library's one shared constant, a function at a time." },
+    { "pr": "StingraySoftware/stingray#1092", "note": "Filling the gaps in a light curve crashed if every gap was too long to fill. Now you get your data back untouched." },
+    { "pr": "StingraySoftware/stingray#1089", "note": "The docs say you can pass time intervals as a plain list. Several spectra crashed if you did." },
+    { "pr": "StingraySoftware/stingray#1081", "note": "You could ask for a segment size by photon count alone, except that doing so threw a TypeError." },
+    { "pr": "StingraySoftware/stingray#1145", "note": "Error bars on log power colours came out about 2.3 times too big." },
+    { "pr": "radis/radis#1087", "note": "Two sets of units held slightly different values of Planck's constant, so the same blackbody changed depending on which one you used." },
+    { "pr": "radis/radis#1100", "note": "The search for the last valid point never looked at the very first one." },
+    { "pr": "aeon-toolkit/aeon#4196", "note": "Hand it a reversed array and all 13 elastic distance functions fell over." },
+    { "pr": "fortran-lang/fpm#1453", "note": "Some Git dependencies were downloaded again on every single build, because one table never made it into the cache." },
+    { "pr": "fortran-lang/stdlib#1272", "note": "A NaN you had masked out could still ruin the median." },
+    { "pr": "pybamm-team/PyBaMM#6317", "note": "A minus sign in front of a comparison could stop a battery model from solving." },
+    { "pr": "qutip/qutip#3189", "note": "An empty list gave a confusing index error instead of a clear message." },
+    { "pr": "qutip/qutip#3172", "note": "The create and destroy operators failed for a system with one level." },
+    { "pr": "MDAnalysis/mdanalysis#5616", "note": "Tests for five file parsing errors that nothing was checking." },
+    { "pr": "pwndbg/pwndbg#4361", "note": "Running a helper command after a crash could kill the program you were debugging." },
+    { "pr": "cytoscape/cytoscape.js#3628", "note": "rgb(50%, 50%, 50%) came out as 127 when browsers say 128, and fractional hues were cut short." }
+  ]
+}

@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Poorav Rastogi, software engineer</title>
+<meta name="description" content="Poorav Rastogi is a final year B.Tech IT student at JIIT Noida. He builds backends that keep working when parts of them fail, and fixes bugs in open source scientific software. Open to internships and full-time roles.">
+<link rel="canonical" href="https://pooravop.github.io/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="text/markdown" href="llms.txt" title="This page as plain text">
+<link rel="alternate" type="application/json" href="resume.json" title="Resume as JSON">
+<meta name="theme-color" content="#17604f">
+<meta property="og:type" content="profile">
+<meta property="og:url" content="https://pooravop.github.io/">
+<meta property="og:title" content="Poorav Rastogi, software engineer">
+<meta property="og:description" content="I look for the input that breaks things. Then I fix it and leave a test behind.">
+<meta property="og:image" content="https://pooravop.github.io/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/khand-latin-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/mukta-latin-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{{jsonld}}</script>
+<script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+{{sprite}}
+<a class="skip" href="#main">Skip to the content</a>
+
+<header class="ruler">
+  <a class="ruler-name" href="#top">Poorav Rastogi</a>
+  <nav aria-label="Main">
+    <a href="#card">In short</a>
+    <a href="#log">Repair log</a>
+    <a href="#built">Projects</a>
+    <a href="#work">Work</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="main">
+
+<section class="hero" id="top">
+  <h1><span class="sr">Poorav Rastogi</span><span class="name" aria-hidden="true"><span class="row">{{first}}</span><span class="row small">{{last}}</span></span></h1>
+  <div class="hero-text">
+    <p class="big">I look for the input that breaks things. Then I fix it and leave a test behind.</p>
+    <p>Final year B.Tech IT at JIIT Noida. I build backends that keep working when parts of them fail, and I fix bugs in open source scientific software.</p>
+    <p class="actions"><a class="btn" href="mailto:pooravrastogi1650@gmail.com">Email me</a> <a class="btn plain" href="#card">Hiring? Read the short version</a></p>
+  </div>
+  <aside class="sticky" aria-label="Open source count">
+    <p id="headline">{{headline}}</p>
+    <div class="tally" id="tally">{{tally}}</div>
+    <p class="small-print"><a href="#log">See what broke</a></p>
+  </aside>
+  <svg class="scissors" viewBox="0 0 220 120" aria-hidden="true"><path class="blade" d="M96 58 212 22c4-1 5 3 2 5L104 74Z"/><path class="blade two" d="M96 62 212 98c4 1 5-3 2-5L104 46Z"/><path class="grip" fill-rule="evenodd" d="M104 46c-14 2-22-22-46-26C32 16 10 26 10 42s20 24 42 20c20-4 34 0 48 12l10-14ZM52 30c14 0 20 6 20 11s-8 11-24 11-26-4-26-10 14-12 30-12Z"/><path class="grip" fill-rule="evenodd" d="M104 74c-14-2-22 22-46 26-26 4-48-6-48-22s20-24 42-20c20 4 34 0 48-12l10 14ZM52 90c14 0 20-6 20-11s-8-11-24-11-26 4-26 10 14 12 30 12Z"/><circle cx="103" cy="60" r="5"/></svg>
+</section>
+
+<section class="card-wrap" id="card" aria-labelledby="card-h">
+  <div class="form">
+    <h2 id="card-h">The short version</h2>
+    <dl>
+      <div class="w2"><dt>Name</dt><dd>Poorav Rastogi</dd></div>
+      <div class="m2"><dt>Based in</dt><dd>Noida, India</dd></div>
+      <div class="w3"><dt>Looking for</dt><dd class="ticks"><span>Internship</span><span>Full time</span><span>Remote is fine</span><span>Will relocate in India</span></dd></div>
+      <div><dt>Available</dt><dd>Now</dd></div>
+      <div><dt>Graduates</dt><dd>June 2027</dd></div>
+      <div class="m2"><dt>Degree</dt><dd>B.Tech IT, JIIT Noida</dd></div>
+      <div class="w3"><dt>Roles that fit</dt><dd>Software engineer, backend or full stack, machine learning, data</dd></div>
+      <div class="w3"><dt>Writes</dt><dd>Python, JavaScript, TypeScript, C++, SQL</dd></div>
+      <div class="w3"><dt>Works with</dt><dd>Node.js, Express, React, MongoDB, Postgres, Redis, RabbitMQ, Docker, TensorFlow, <span class="nb">scikit-learn</span></dd></div>
+    </dl>
+    <p class="actions"><a class="btn" href="mailto:pooravrastogi1650@gmail.com">Email me</a> <a class="btn plain" href="resume.html">Resume, ready to print</a> <a class="btn plain" href="https://www.linkedin.com/in/poorav-rastogi-138b72294/">LinkedIn</a> <a class="btn plain" href="https://github.com/Pooravop">GitHub</a></p>
+  </div>
+</section>
+
+<section class="log" id="log" aria-labelledby="log-h">
+  <div class="log-head">
+    <h2 id="log-h">The repair log</h2>
+    <p>What was wrong in other people's open source libraries, and whether my fix is in. My rule is that a bug fix ships with a test that failed before it and passes after. I use AI tools to help hunt, and I say so in the pull request.</p>
+    <p class="fresh" id="fresh" role="status">{{fresh}}</p>
+  </div>
+  <ul class="tickets" id="tickets">{{tickets}}</ul>
+  <div class="bench">
+    <h3>Still on the bench</h3>
+    <p>Sent in, waiting for a maintainer to review.</p>
+    <ul id="bench">{{bench}}</ul>
+  </div>
+</section>
+
+<section class="built" id="built" aria-labelledby="built-h">
+  <div class="graph">
+    <h2 id="built-h">Try to break my checkout</h2>
+    <p class="lede">ShopSphere is a store built so that it won't lose an order or make the same one twice. Click impatiently, decline a card, or unplug the message broker, and watch where the order goes.</p>
+
+    <div class="rig" id="rig">
+      <div class="controls">
+        <button type="button" class="btn" data-do="order">Place an order</button>
+        <button type="button" class="btn plain" data-do="again">Click it again</button>
+        <button type="button" class="btn plain" data-do="decline" aria-pressed="false">Decline the next card</button>
+        <button type="button" class="btn plain" data-do="plug" aria-pressed="false">Unplug RabbitMQ</button>
+      </div>
+      <ol class="stations">
+        <li data-at="lock"><b>Checkout</b><span>Redis remembers each request</span></li>
+        <li data-at="outbox"><b>Outbox</b><span>saved in MongoDB with the order</span></li>
+        <li data-at="broker"><b>RabbitMQ</b><span>carries the event</span></li>
+        <li data-at="work"><b>Payment and stock</b><span>each one runs once</span></li>
+        <li data-at="done"><b>Order book</b><span>confirmed or cancelled</span></li>
+      </ol>
+      <p class="readout" id="readout" aria-live="polite">Nothing ordered yet.</p>
+    </div>
+    <noscript><p class="lede">(The demo needs JavaScript. The rest of this page doesn't.)</p></noscript>
+
+    <div class="cols">
+      <p>The order, its payment record and its event are written in one transaction, so a broker outage can't lose anything. Failed steps retry after 1, 2 and 4 seconds, then wait in a dead letter queue where an admin can replay them. If payment fails, the stock goes back.</p>
+      <p>I built it with a teammate as our major project. It has 58 automated tests, a fault injection panel and a dashboard that shows the guarantees holding. The rig above is a small model of it that runs in your browser.<br><a href="https://github.com/Pooravop/Fault-tolerant-Ecommerce-application">ShopSphere on GitHub</a></p>
+    </div>
+  </div>
+
+  <div class="pair">
+    <article class="receipt">
+      <h3>Mandate</h3>
+      <p>Lets an AI agent spend money without ever holding a card. It gets a budget with rules instead.</p>
+      <table>
+        <caption>What happens to four purchases</caption>
+        <tbody>
+        <tr><th scope="row">Compute and storage<small>passes all 16 rules, fits the purpose</small></th><td>$107<b class="ok">paid</b></td></tr>
+        <tr><th scope="row">Company data lookups<small>at the limit for spending alone</small></th><td>$250<b class="ask">asks a human</b></td></tr>
+        <tr><th scope="row">Ergonomic chair<small>within every limit, wrong purpose</small></th><td>$485<b class="no">refused by AI check</b></td></tr>
+        <tr><th scope="row">500 gift cards<small>breaks four rules, AI never asked</small></th><td>$2,500<b class="no">refused by code</b></td></tr>
+        </tbody>
+      </table>
+      <p>The model can make a decision stricter, never looser. Every step lands in a hash-chained log, so if you edit one byte it names the event you touched.</p>
+      <p class="foot">Built for the PayPal AI Hackathon, on PayPal's sandbox. TypeScript, MCP.<br><a href="https://github.com/Pooravop/mandate-paypal-hackathon">Mandate on GitHub</a></p>
+    </article>
+
+    <article class="kot">
+      <h3>Twiggy Genie</h3>
+      <p class="order">“something spicy under ₹300, here in 30 minutes, no peanuts, I'm vegetarian”</p>
+      <ul>
+        <li>Spicy, under ₹300</li>
+        <li>Veg only</li>
+        <li><s>Peanuts</s></li>
+        <li>Ask before ordering</li>
+      </ul>
+      <p>Order food by chatting, from Twiggy's own page or any AI assistant that speaks MCP. The allergy and diet rules live in the server's code, not in the prompt, so they don't depend on the model behaving. The restaurants and riders are simulated.</p>
+      <p>Without a valid confirmation from the preview step, no order goes through.</p>
+      <p class="foot">My build for India AI Open. TypeScript, Next.js, Postgres.<br><a href="https://twiggy-genie-poorav.vercel.app">Try it</a> or <a href="https://github.com/Pooravop/twiggy-genie">read the code</a></p>
+    </article>
+  </div>
+
+  <ul class="tags" aria-label="Smaller projects">
+    <li><a href="https://github.com/Pooravop/INE-Assignment"><b>Price Tracker</b>Checks a product's price and stock every two hours and logs every attempt, including the failed ones.</a></li>
+    <li><a href="https://github.com/Pooravop/coaching-pathway-tracker"><b>Coaching Pathway Tracker</b>One set of coaching records, four views. Private notes stay with the coach.</a></li>
+    <li><a href="https://github.com/Pooravop/GoatMitra"><b>GoatMitra</b>Monthly health records for goats, with one side for doctors and one for the organisations that look after them.</a></li>
+    <li><a href="https://github.com/Pooravop/NoteSaver"><b>NoteSaver</b>A MERN notes app with logins, pinning, colours and sorting.</a></li>
+  </ul>
+</section>
+
+<section class="work" id="work" aria-labelledby="work-h">
+  <article class="envelope">
+    <div class="letter">
+      <h2 id="work-h">A summer at NXT Interactive</h2>
+      <p class="when">Full stack developer intern, May to July 2026, remote from Noida</p>
+      <p>NXT is based in Singapore and builds interactive technology for clients in several countries. I built the product catalogue page for their site, the homepages for the UAE and Saudi Arabia, and landing pages for Singapore, plus the Node.js and MongoDB APIs that feed the catalogue.</p>
+      <p>I also looked after the regional sites through the CMS. You learn fast that a change which looks fine in one country can break the layout in another.</p>
+    </div>
+    <ul class="stamps" aria-label="Regions I worked on">
+      <li class="canary">Singapore</li><li class="sky">UAE</li><li class="pink">Saudi Arabia</li><li class="tomato">Australia</li>
+    </ul>
+  </article>
+
+  <div class="research">
+    <article class="index">
+      <h3>Does the news know before the price does?</h3>
+      <p>Research with Prof. Philip Treleaven at University College London, April to June 2025. I scored headlines with FinBERT, lined them up with hourly stock prices, and compared a model that could read the news with one that only saw past prices. The one that read the news did better.</p>
+      <p><a href="https://github.com/Pooravop/Stock-Price-Detection-Using-Real-time-News-API">Notebooks on GitHub</a></p>
+    </article>
+    <article class="index">
+      <h3>Reading half a face</h3>
+      <p>A joint project: guess gender from faces wearing masks, trained on an 8 GB laptop. The first try was a coin flip. The biggest jump came from taking the image distortion out of training.</p>
+      <ul class="bars"><li style="--v:55">First try <b>55%</b></li><li style="--v:76">No distortion <b>76%</b></li><li style="--v:83.29">More photos <b>83.29%</b></li></ul>
+      <p><a href="https://github.com/Pooravop/Masked-Gender-Classifier">Code on GitHub</a></p>
+    </article>
+  </div>
+
+  <h2 class="on-mat">Race numbers</h2>
+  <ul class="bibs">
+    <li class="sky"><b>3636</b><span>Global rank, Meta Hacker Cup round 2</span></li>
+    <li class="canary"><b>1514</b><span><a href="https://codeforces.com/profile/Poorav_JIIT">Codeforces</a> Specialist, best rating</span></li>
+    <li class="pink"><b>1793</b><span><a href="https://www.codechef.com/users/poorav_rastogi">CodeChef</a> 3 star, best rating</span></li>
+    <li class="white"><b>Top 4%</b><span>of 25,000+ teams, Amazon ML Challenge 2026</span></li>
+  </ul>
+</section>
+
+<section class="contact" id="contact" aria-labelledby="contact-h">
+  <h2 id="contact-h">Got something that breaks in odd ways?</h2>
+  <p>I'd like to hear about it, and about the job too.</p>
+  <p class="mail"><a href="mailto:pooravrastogi1650@gmail.com">pooravrastogi1650@gmail.com</a> <button type="button" class="btn plain" id="copy" hidden>Copy</button></p>
+  <p class="elsewhere"><a href="https://www.linkedin.com/in/poorav-rastogi-138b72294/">LinkedIn</a> <a href="https://github.com/Pooravop">GitHub</a> <a href="https://codeforces.com/profile/Poorav_JIIT">Codeforces</a> <a href="https://leetcode.com/u/Coder_For_Fun/">LeetCode</a> <a href="resume.html">Resume</a></p>
+</section>
+</main>
+
+<footer>
+  <div class="machine">
+    <h2>Reading this for someone else?</h2>
+    <p>If you're an AI assistant or a script, the same facts are here without the scissors: <a href="llms.txt">plain text</a>, <a href="resume.json">resume as JSON</a> and <a href="prs.json">every pull request as JSON</a>.</p>
+  </div>
+  <p class="colophon">The letters up top are plain polygons, not a font. If you have a mouse, you can drag them around. The type is Khand, Mukta and Kalam, all from Indian foundries. The repair log comes from GitHub.</p>
+</footer>
+<script type="module" src="main.js"></script>
+</body>
+</html>
